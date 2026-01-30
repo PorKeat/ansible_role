@@ -1,0 +1,4 @@
+---
+- name: "Hello porkeat"
+  debug:
+    msg: "work on {{ inventory_hostname }}"
